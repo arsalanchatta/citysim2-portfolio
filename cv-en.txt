@@ -1,0 +1,63 @@
+Software Developer
+CitySim2 | Independent creator and technical owner | AI-assisted development
+Godot 4.7.2 | GDScript | GitHub Actions
+- Specified interfaces between construction, routing and persistence in a typed Godot project.
+- Protected 110 fixed mode IDs and verified saves across three format versions.
+https://arsalanchatta.github.io/citysim2-portfolio/
+
+Simulation Engineer
+CitySim2 | Independent creator and technical owner | AI-assisted development
+Godot 4.7.2 | GDScript | GitHub Actions
+- Defined coupled models of utility capacity, workplace access and freight availability.
+- Used 1,000-tick replays to test deterministic outcomes and restart behaviour.
+https://arsalanchatta.github.io/citysim2-portfolio/
+
+Scientific Software Developer
+CitySim2 | Independent creator and technical owner | AI-assisted development
+Godot 4.7.2 | GDScript | GitHub Actions
+- Specified interactions between production functions, wage adjustment and market prices.
+- Required separate controls for intentional model changes and unchanged random sequences.
+https://arsalanchatta.github.io/citysim2-portfolio/
+
+Data and Computational Modelling Analyst
+CitySim2 | Independent creator and technical owner | AI-assisted development
+Godot 4.7.2 | GDScript | GitHub Actions
+- Compared a high-upkeep stress city with a right-sized fiscal control under fixed coefficients.
+- Separated recurring surplus ($114.59 per tick over the last 200 ticks) from event-driven cash flow.
+https://arsalanchatta.github.io/citysim2-portfolio/
+
+AI-Assisted Software Engineer
+CitySim2 | Independent creator and technical owner | AI-assisted development
+Godot 4.7.2 | GDScript | GitHub Actions
+- Directed coding agents through bounded implementation tasks with explicit test and rollback boundaries.
+- Required reproducible receipts and reviewed failures before accepting 21 modernization units.
+https://arsalanchatta.github.io/citysim2-portfolio/
+
+Technical Business Analyst
+CitySim2 | Independent creator and technical owner | AI-assisted development
+Godot 4.7.2 | GDScript | GitHub Actions
+- Translated revenue ownership into separate treatment for municipal receipts, private sales and grants.
+- Specified dashboard metrics separating inventory, visitor activity and spendable municipal income.
+https://arsalanchatta.github.io/citysim2-portfolio/
+
+QA and Test Automation Engineer
+CitySim2 | Independent creator and technical owner | AI-assisted development
+Godot 4.7.2 | GDScript | GitHub Actions
+- Set acceptance checks for deterministic replay, save compatibility and native rendering.
+- Reviewed the final dashboard suite with 82 headless and 100 native checks and inspected timing separately.
+https://arsalanchatta.github.io/citysim2-portfolio/
+
+Technical Product Development
+CitySim2 | Independent creator and technical owner | AI-assisted development
+Godot 4.7.2 | GDScript | GitHub Actions
+- Planned and accepted a 21-unit modernization programme spanning simulation, 3D assets and accessible controls.
+- Kept device acceptance and commercial readiness separate from engineering completion.
+https://arsalanchatta.github.io/citysim2-portfolio/
+
+Junior DevOps and cross-platform deployment
+CitySim2 | Independent creator and technical owner | AI-assisted development
+Godot 4.7.2 | GDScript | GitHub Actions
+- Directed private GitHub Actions packaging for an ARM64 iOS device target from a Windows workflow.
+- Verified binary metadata, resource integrity and unsigned delivery with no additional compute charge.
+https://arsalanchatta.github.io/citysim2-portfolio/
+

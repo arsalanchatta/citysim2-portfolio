@@ -1,0 +1,5 @@
+CitySim2 | Arsalan Chattha
+
+Mit CitySim2 untersuche ich, wie städtische Infrastruktur und eine simulierte Wirtschaft zusammenwirken. Ich definierte Modellregeln, prüfte die Architektur, koordinierte die Umsetzung mit KI-Agenten und legte reproduzierbare Tests fest. Eine Kernfrage war, wie sich doppelte Warenbuchungen verhindern lassen. Außerdem betreute ich einen ARM64-Gerätebuild über GitHub Actions und die unabhängige Prüfung der unsignierten IPA unter Windows. Das Portfolio zeigt Spielaufnahmen, Messbedingungen und offene Freigabepunkte.
+
+https://arsalanchatta.github.io/citysim2-portfolio/de.html

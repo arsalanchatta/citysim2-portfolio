@@ -1,0 +1,63 @@
+Softwareentwickler
+CitySim2 | Eigenprojekt und technische Leitung | KI-gestützte Entwicklung
+Godot 4.7.2 | GDScript | GitHub Actions
+- Definierte Schnittstellen zwischen Bau, Routing und Speicherung in Godot mit typisiertem GDScript.
+- Sicherte 110 feste Modus-IDs und prüfte Spielstände aus drei Formatversionen.
+https://arsalanchatta.github.io/citysim2-portfolio/de.html
+
+Simulationsingenieur
+CitySim2 | Eigenprojekt und technische Leitung | KI-gestützte Entwicklung
+Godot 4.7.2 | GDScript | GitHub Actions
+- Konzipierte gekoppelte Modelle für Versorgung, Erreichbarkeit von Arbeitsplätzen und Fracht.
+- Prüfte deterministische Ergebnisse und Neustarts mit Testläufen über 1.000 Schritte.
+https://arsalanchatta.github.io/citysim2-portfolio/de.html
+
+Entwickler wissenschaftlicher Software
+CitySim2 | Eigenprojekt und technische Leitung | KI-gestützte Entwicklung
+Godot 4.7.2 | GDScript | GitHub Actions
+- Spezifizierte Wechselwirkungen zwischen Produktionsfunktion, Lohnanpassung und Marktpreisen.
+- Forderte getrennte Kontrollen für gezielte Modelländerungen und unveränderte Zufallsfolgen.
+https://arsalanchatta.github.io/citysim2-portfolio/de.html
+
+Datenanalyst für computergestützte Modellierung
+CitySim2 | Eigenprojekt und technische Leitung | KI-gestützte Entwicklung
+Godot 4.7.2 | GDScript | GitHub Actions
+- Verglich ein Belastungsszenario mit einer bedarfsgerecht dimensionierten Teststadt bei konstanten Koeffizienten.
+- Trennte den laufenden Überschuss von 114,59 $ je Schritt im Mittel der letzten 200 Schritte von ereignisabhängigen Zahlungen.
+https://arsalanchatta.github.io/citysim2-portfolio/de.html
+
+Softwareentwickler mit KI-Unterstützung
+CitySim2 | Eigenprojekt und technische Leitung | KI-gestützte Entwicklung
+Godot 4.7.2 | GDScript | GitHub Actions
+- Steuerte KI-Agenten durch abgegrenzte Aufgaben mit klaren Prüf- und Änderungsgrenzen.
+- Verlangte reproduzierbare Nachweise und prüfte Fehler vor der Abnahme von 21 Modernisierungseinheiten.
+https://arsalanchatta.github.io/citysim2-portfolio/de.html
+
+Technischer Business Analyst
+CitySim2 | Eigenprojekt und technische Leitung | KI-gestützte Entwicklung
+Godot 4.7.2 | GDScript | GitHub Actions
+- Übersetzte Einnahmenzuständigkeiten in Regeln für kommunale Erlöse, private Umsätze und Zuschüsse.
+- Definierte Kennzahlen für Bestände, Besucheraktivität und verfügbare kommunale Einnahmen.
+https://arsalanchatta.github.io/citysim2-portfolio/de.html
+
+QA und Testautomatisierung
+CitySim2 | Eigenprojekt und technische Leitung | KI-gestützte Entwicklung
+Godot 4.7.2 | GDScript | GitHub Actions
+- Definierte Abnahmekriterien für reproduzierbare Testläufe, Speicherkompatibilität und native Darstellung.
+- Prüfte die abschließende Dashboard-Suite mit 82 Headless- und 100 nativen Prüfungen sowie separaten Zeitmessungen.
+https://arsalanchatta.github.io/citysim2-portfolio/de.html
+
+Technische Produktentwicklung
+CitySim2 | Eigenprojekt und technische Leitung | KI-gestützte Entwicklung
+Godot 4.7.2 | GDScript | GitHub Actions
+- Plante und prüfte 21 Modernisierungseinheiten für Simulation, 3D-Modelle und Bedienung.
+- Trennte Geräteabnahme und Marktreife vom technischen Projektabschluss.
+https://arsalanchatta.github.io/citysim2-portfolio/de.html
+
+Junior DevOps und plattformübergreifende Bereitstellung
+CitySim2 | Eigenprojekt und technische Leitung | KI-gestützte Entwicklung
+Godot 4.7.2 | GDScript | GitHub Actions
+- Koordinierte einen privaten GitHub-Actions-Build für iOS auf ARM64 aus einem Windows-Arbeitsablauf.
+- Prüfte Binärmetadaten, Ressourcenintegrität und unsignierte Auslieferung ohne zusätzliche Rechenkosten.
+https://arsalanchatta.github.io/citysim2-portfolio/de.html
+

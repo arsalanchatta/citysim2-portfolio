@@ -1,0 +1,5 @@
+CitySim2 | Arsalan Chattha
+
+I created CitySim2 to explore the relationship between urban infrastructure and a simulated economy. I defined model rules, reviewed architecture, coordinated implementation with AI coding agents and set reproducible tests. A central challenge was ensuring that a delivery could never add goods twice. I also oversaw an ARM64 device build through GitHub Actions and independent verification of the unsigned IPA on Windows. The portfolio includes gameplay, benchmark context and release limitations.
+
+https://arsalanchatta.github.io/citysim2-portfolio/
